@@ -1,0 +1,122 @@
+{
+  "id": "class-demo",
+  "title": "Demo class: bar models (comparison)",
+  "mode": "practice",
+  "created": "2026-12-07",
+  "items": [
+    {
+      "n": 1,
+      "node": "wp.add-sub-1step",
+      "text": "Mia has 38 stickers. Her friend gives her 27 more stickers. How many stickers does Mia have now?",
+      "answerType": "integer",
+      "check": "38 + 27",
+      "answer": 65,
+      "unit": "stickers"
+    },
+    {
+      "n": 2,
+      "node": "wp.bar-part-whole",
+      "text": "Sam has 64 cards. Mei has 27 fewer cards than Sam. How many cards do they have altogether?",
+      "answerType": "integer",
+      "check": "64 + (64 - 27)",
+      "answer": 101,
+      "unit": "cards"
+    },
+    {
+      "n": 3,
+      "node": "wp.bar-part-whole",
+      "text": "A shop sold 85 red balloons. It sold 29 more blue balloons than red balloons. How many balloons did the shop sell altogether?",
+      "answerType": "integer",
+      "check": "85 + (85 + 29)",
+      "answer": 199,
+      "unit": "balloons"
+    },
+    {
+      "n": 4,
+      "node": "wp.add-sub-2step",
+      "text": "A shop had 250 pens. It sold 87 pens in the morning and 64 pens in the afternoon. How many pens are left?",
+      "answerType": "integer",
+      "check": "250 - 87 - 64",
+      "answer": 99,
+      "unit": "pens"
+    },
+    {
+      "n": 5,
+      "node": "wp.bar-part-whole",
+      "text": "Ann has 45 stickers. Ben has 18 more stickers than Ann. How many stickers do they have altogether?",
+      "answerType": "choice",
+      "check": "45 + (45 + 18)",
+      "answer": "108",
+      "choices": [
+        "63",
+        "72",
+        "90",
+        "108"
+      ],
+      "unit": "stickers"
+    },
+    {
+      "n": 6,
+      "node": "mul.div-relationship",
+      "text": "Find the missing number: 7 × ___ = 63",
+      "answerType": "integer",
+      "check": "63 / 7",
+      "answer": 9
+    },
+    {
+      "n": 7,
+      "node": "wp.mul-div-1step",
+      "text": "48 sweets are shared equally among 6 children. How many sweets does each child get?",
+      "answerType": "integer",
+      "check": "48 / 6",
+      "answer": 8,
+      "unit": "sweets"
+    },
+    {
+      "n": 8,
+      "node": "wp.bar-part-whole",
+      "text": "Dan has 36 coins. Eva has 14 more coins than Dan. Fay has 9 fewer coins than Eva. How many coins do Eva and Fay have? Give Eva's number first, then Fay's.",
+      "answerType": "list",
+      "check": "(36 + 14, 36 + 14 - 9)",
+      "answer": [
+        50,
+        41
+      ],
+      "ordered": true
+    },
+    {
+      "n": 9,
+      "node": "mul.3by1",
+      "text": "Work out: 234 × 3",
+      "answerType": "integer",
+      "check": "234 * 3",
+      "answer": 702
+    },
+    {
+      "n": 10,
+      "node": "add.3digit",
+      "text": "Work out: 502 − 247",
+      "answerType": "integer",
+      "check": "502 - 247",
+      "answer": 255
+    },
+    {
+      "n": 11,
+      "node": "wp.bar-part-whole",
+      "text": "A baker made 148 buns in the morning. In the afternoon he made 76 fewer buns than in the morning. How many buns did he make altogether?",
+      "answerType": "integer",
+      "check": "148 + (148 - 76)",
+      "answer": 220,
+      "unit": "buns"
+    },
+    {
+      "n": 12,
+      "node": "money.add-sub",
+      "text": "Ken buys a book for $14 and a ruler for $6. He pays with a $50 note. How much change does he get?",
+      "answerType": "integer",
+      "check": "50 - (14 + 6)",
+      "answer": 30,
+      "unit": "$"
+    }
+  ]
+}

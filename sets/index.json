@@ -1,0 +1,17 @@
+[
+  {
+    "id": "class-demo",
+    "title": "Demo class: bar models (comparison)",
+    "mode": "practice",
+    "created": "2026-12-07",
+    "count": 12,
+    "lesson": "classes/demo/index.html"
+  },
+  {
+    "id": "placement-1",
+    "title": "Placement Test 1",
+    "mode": "placement",
+    "created": "2026-12-05",
+    "count": 15
+  }
+]

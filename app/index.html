@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Math Practice</title>
+<style>
+  :root {
+    --bg: #f7f5ef;
+    --card: #ffffff;
+    --ink: #1f2933;
+    --muted: #667085;
+    --accent: #2f6fde;
+    --accent-ink: #ffffff;
+    --line: #d8d4c8;
+    --warn-bg: #fff4d6;
+    --warn-line: #f0c75e;
+    --done: #2e8b57;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--ink); }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 22px; line-height: 1.45;
+    padding: max(20px, env(safe-area-inset-top)) 20px 40px;
+    -webkit-text-size-adjust: 100%;
+  }
+  main { max-width: 760px; margin: 0 auto; }
+  h1 { font-size: 34px; margin: 8px 0 20px; }
+  h2 { font-size: 28px; margin: 0 0 12px; }
+  p { margin: 0 0 14px; }
+  .muted { color: var(--muted); }
+  .topbar { margin-bottom: 10px; display: flex; gap: 10px; }
+  .homelink { display: inline-block; font-size: 18px; color: var(--accent); text-decoration: none;
+              padding: 8px 14px; border: 1px solid var(--line); border-radius: 10px; background: #fff; }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 16px;
+    padding: 24px; margin-bottom: 16px;
+  }
+  a.set { display: block; color: inherit; text-decoration: none; }
+  a.set .title { font-size: 26px; font-weight: 600; }
+  a.set .meta { color: var(--muted); font-size: 18px; }
+  .badge { display: inline-block; font-size: 16px; padding: 2px 10px; border-radius: 999px;
+           background: #eef2ff; color: var(--accent); margin-left: 8px; vertical-align: middle; }
+  .badge.done { background: #e7f6ee; color: var(--done); }
+  .tag {
+    font-size: 30px; font-weight: 700; letter-spacing: .5px; text-align: center;
+    background: var(--ink); color: #fff; border-radius: 12px; padding: 10px 14px; margin-bottom: 18px;
+  }
+  .question { font-size: 26px; white-space: pre-wrap; }
+  .figure { margin: 18px 0; text-align: center; }
+  .figure svg { width: min(100%, 480px); height: auto; }
+  .answer { margin-top: 24px; display: flex; flex-direction: column; gap: 18px; }
+  .row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .row .label { font-weight: 600; min-width: 90px; }
+  .unit { font-size: 24px; color: var(--muted); }
+  input.num {
+    font: inherit; font-size: 30px; width: 170px; padding: 10px 12px; text-align: center;
+    border: 2px solid var(--line); border-radius: 12px; background: #fff; color: var(--ink);
+  }
+  input.num.small { width: 130px; }
+  input.num::placeholder { font-size: 17px; color: #a0a7b4; }
+  input.num:focus { outline: none; border-color: var(--accent); }
+  .frac { display: inline-flex; flex-direction: column; align-items: center; gap: 6px; }
+  .frac .bar { width: 120px; height: 3px; background: var(--ink); border-radius: 2px; }
+  .sep { font-size: 26px; font-weight: 700; color: var(--muted); }
+  .nav { display: flex; gap: 12px; margin-top: 28px; }
+  button {
+    font: inherit; font-size: 24px; padding: 14px 22px; border-radius: 14px; cursor: pointer;
+    border: 2px solid var(--line); background: #fff; color: var(--ink); min-height: 60px;
+  }
+  button.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); flex: 1; }
+  button:disabled { opacity: .4; }
+  .warn {
+    background: var(--warn-bg); border: 2px solid var(--warn-line); border-radius: 16px;
+    padding: 22px; font-size: 28px; font-weight: 700; text-align: center; margin: 10px 0 20px;
+  }
+  .progress { height: 8px; background: var(--line); border-radius: 4px; overflow: hidden; margin-bottom: 18px; }
+  .progress > div { height: 100%; background: var(--accent); }
+  .big { font-size: 30px; font-weight: 700; }
+  .error { color: #b42318; }
+  .choices { display: flex; flex-direction: column; gap: 12px; width: 100%; }
+  button.choice { font-size: 26px; text-align: left; padding: 18px 22px; min-height: 72px; }
+  button.choice.selected { border-color: var(--accent); background: #eef2ff; font-weight: 600; }
+  .hint { font-size: 17px; color: var(--muted); }
+  input.num.wide { width: 100%; text-align: left; }
+  .feedback { margin-top: 20px; padding: 16px 20px; border-radius: 14px; font-size: 24px; font-weight: 600; }
+  .feedback.ok { background: #e7f6ee; color: var(--done); }
+  .feedback.bad { background: #fdecea; color: #b42318; }
+  .feedback .key { font-weight: 700; }
+  .reminder { background: var(--warn-bg); border: 2px solid var(--warn-line); border-radius: 14px; padding: 16px 20px; }
+</style>
+</head>
+<body>
+<main id="app"><p class="muted">Loading…</p></main>
+<script src="check.js"></script>
+<script>
+"use strict";
+(function () {
+  const app = document.getElementById("app");
+  const setCache = {};
+
+  // ---------- storage: am:<setId> = {answers: {n: raw}, pos: n, done: bool, first: {n: raw}, tries: {n: 1|2}, result: {n: bool}}
+  // (first/tries/result are only written when a practice question is checked; older saved data without them still loads)
+  function loadState(id) {
+    try {
+      const s = JSON.parse(localStorage.getItem("am:" + id) || "null");
+      if (s && typeof s === "object") {
+        return { answers: s.answers || {}, pos: s.pos || 1, done: !!s.done,
+                 first: s.first || {}, tries: s.tries || {}, result: s.result || {} };
+      }
+    } catch (e) { /* ignore broken storage */ }
+    return { answers: {}, pos: 1, done: false, first: {}, tries: {}, result: {} };
+  }
+  function saveState(id, st) {
+    try { localStorage.setItem("am:" + id, JSON.stringify(st)); } catch (e) { /* storage full or private mode */ }
+  }
+
+  // ---------- helpers
+  function el(tag, attrs, ...kids) {
+    const e = document.createElement(tag);
+    for (const [k, v] of Object.entries(attrs || {})) {
+      if (k === "class") e.className = v;
+      else if (k.startsWith("on")) e.addEventListener(k.slice(2), v);
+      else if (v !== false && v != null) e.setAttribute(k, v === true ? "" : v);
+    }
+    for (const k of kids.flat()) if (k != null) e.append(k instanceof Node ? k : document.createTextNode(String(k)));
+    return e;
+  }
+  // Every screen gets a small Home link (top left, away from the big buttons) back to the site's main menu.
+  // Answers are saved on every keystroke, so leaving mid-question loses nothing.
+  // On a lesson's practice set there is also a "Lesson" link back to that class page (worked examples).
+  let lessonHref = null; // set by route() for the current set
+  function topbar() {
+    const blur = () => { if (document.activeElement) document.activeElement.blur(); };
+    return el("div", { class: "topbar" },
+      el("a", { class: "homelink", href: "../index.html", onclick: blur }, "🏠 Home"),
+      lessonHref ? el("a", { class: "homelink lessonlink", href: "../" + lessonHref, onclick: blur }, "📖 Lesson") : null);
+  }
+  function render(...nodes) {
+    app.replaceChildren(topbar(), ...nodes.flat().filter(n => n != null));
+    window.scrollTo(0, 0);
+  }
+  let indexCache = null;
+  async function getIndex() {
+    if (!indexCache) indexCache = await fetchJSON("../sets/index.json");
+    return indexCache;
+  }
+  async function lessonFor(id) {
+    try {
+      const e = (await getIndex()).find(s => s.id === id);
+      return e && typeof e.lesson === "string" && /^classes\/[A-Za-z0-9._-]+\/index\.html$/.test(e.lesson) ? e.lesson : null;
+    } catch (e) { return null; } // the button is a convenience: never block the questions
+  }
+  function go(hash) { location.hash = hash; }
+  async function fetchJSON(url) {
+    const r = await fetch(url, { cache: "no-cache" });
+    if (!r.ok) throw new Error(url + ": " + r.status);
+    return r.json();
+  }
+  async function getSet(id) {
+    if (!setCache[id]) setCache[id] = await fetchJSON("../sets/" + encodeURIComponent(id) + ".json");
+    return setCache[id];
+  }
+  function tagText(set, n) { return "Set " + set.id + " · #" + n; }
+  function complete(raw) { // every box of every part is filled
+    if (raw == null) return false;
+    if (typeof raw === "string") return raw.trim() !== "";
+    const vals = Object.values(raw);
+    return vals.length > 0 && vals.every(complete);
+  }
+  function answered(raw) {
+    if (raw == null) return false;
+    if (typeof raw === "string") return raw.trim() !== "";
+    return Object.values(raw).some(answered);
+  }
+
+  // ---------- input widgets: each returns {node, get(), set(raw)}
+  function numInput(mode, cls, placeholder) {
+    return el("input", {
+      class: "num" + (cls ? " " + cls : ""), type: "text", autocomplete: "off", autocorrect: "off",
+      autocapitalize: "off", spellcheck: "false",
+      inputmode: mode, pattern: mode === "numeric" ? "[0-9]*" : null, placeholder: placeholder || null,
+      "aria-label": placeholder || "answer",
+    });
+  }
+  function widget(kind, unit, label) {
+    const fields = {};
+    let body;
+    if (kind === "integer" || kind === "decimal") {
+      fields.value = numInput(kind === "integer" ? "numeric" : "decimal");
+      body = [fields.value];
+    } else if (kind === "remainder") {
+      fields.q = numInput("numeric", "small", "quotient");
+      fields.r = numInput("numeric", "small", "remainder");
+      body = [fields.q, el("span", { class: "sep" }, "R"), fields.r];
+    } else if (kind === "fraction" || kind === "mixed") {
+      // insertion order = focus order: whole number first for mixed numbers
+      if (kind === "mixed") fields.whole = numInput("numeric", "small", "whole");
+      fields.num = numInput("numeric", "small", "top");
+      fields.den = numInput("numeric", "small", "bottom");
+      const frac = el("span", { class: "frac" }, fields.num, el("span", { class: "bar" }), fields.den);
+      body = kind === "mixed" ? [fields.whole, frac] : [frac];
+    } else {
+      fields.value = numInput("text");
+      body = [fields.value];
+    }
+    const row = el("div", { class: "row" },
+      label ? el("span", { class: "label" }, label) : null,
+      body,
+      unit ? el("span", { class: "unit" }, unit) : null);
+    return {
+      node: row,
+      get() {
+        if (fields.value) return fields.value.value;
+        const o = {};
+        for (const [k, f] of Object.entries(fields)) o[k] = f.value;
+        return o;
+      },
+      set(raw) {
+        if (raw == null) return;
+        if (fields.value) { fields.value.value = typeof raw === "string" ? raw : ""; return; }
+        for (const [k, f] of Object.entries(fields)) f.value = (raw && raw[k]) || "";
+      },
+      focus() { const first = Object.values(fields)[0]; if (first) first.focus(); },
+    };
+  }
+  function choiceWidget(item) {
+    let value = "";
+    const btns = (item.choices || []).map(c => el("button", { class: "choice", type: "button", onclick: () => pick(c) }, c));
+    const node = el("div", { class: "choices" }, btns);
+    function mark() { btns.forEach(b => b.classList.toggle("selected", b.textContent === value)); }
+    function pick(c) { value = c; mark(); node.dispatchEvent(new Event("input", { bubbles: true })); }
+    return {
+      node,
+      get() { return value; },
+      set(raw) { if (typeof raw === "string" && raw) { value = raw; mark(); } },
+      focus() {},
+    };
+  }
+  function listWidget(item) {
+    const f = numInput("text", "wide", "e.g. 1, 2, 3");
+    return {
+      node: el("div", { class: "answer" }, f, el("div", { class: "hint" },
+        "separate with commas" + (item.ordered === false ? " (any order)" : " (in order)"))),
+      get() { return f.value; },
+      set(raw) { if (typeof raw === "string") f.value = raw; },
+      focus() { f.focus(); },
+    };
+  }
+  function itemWidget(item) {
+    if (item.answerType === "choice") return choiceWidget(item);
+    if (item.answerType === "list") return listWidget(item);
+    if (item.answerType !== "multi") return widget(item.answerType, item.unit, null);
+    const parts = (item.parts || []).map(p => widget(p.answerType, p.unit, p.label));
+    return {
+      node: el("div", { class: "answer" }, parts.map(p => p.node)),
+      get() { return parts.map(p => p.get()); },
+      set(raw) { if (Array.isArray(raw)) parts.forEach((p, i) => p.set(raw[i])); },
+      focus() { if (parts[0]) parts[0].focus(); },
+    };
+  }
+
+  // ---------- screens
+  async function home() {
+    let list;
+    try { list = await getIndex(); }
+    catch (e) { render(el("h1", {}, "Math Practice"), el("p", { class: "error" }, "Could not load the list of sets.")); return; }
+    const cards = list.map(s => {
+      const st = loadState(s.id);
+      let badge;
+      if (st.done) badge = el("span", { class: "badge done" }, "Done");
+      else if (st.pos > 1 || Object.keys(st.answers).length) badge = el("span", { class: "badge" }, "At #" + st.pos);
+      else badge = el("span", { class: "badge" }, "New");
+      return el("a", { class: "set card", href: "#/set/" + encodeURIComponent(s.id) },
+        el("div", { class: "title" }, s.title, badge),
+        el("div", { class: "meta" }, "Set " + s.id + " · " + s.count + " questions · " + s.created));
+    });
+    render(el("h1", {}, "Math Practice"),
+      cards.length ? cards : el("p", { class: "muted" }, "No sets yet."));
+  }
+
+  function start(set) {
+    const st = loadState(set.id);
+    const resume = !st.done && (st.pos > 1 || Object.keys(st.answers).length > 0);
+    const kids = [el("h1", {}, set.title), el("div", { class: "tag" }, "Set " + set.id)];
+    if (set.mode === "placement") {
+      kids.push(el("div", { class: "warn" }, "Do this on your own — no help from grown-ups!"));
+    }
+    kids.push(el("div", { class: "card" },
+      el("p", {}, "Write the Set name and question number on your paper for every question."),
+      el("p", {}, "Show your working on paper. Then type your answer here."),
+      el("p", { class: "muted" }, set.items.length + " questions. It's OK to skip a question you can't do.")));
+    kids.push(el("div", { class: "nav" },
+      el("button", { onclick: () => go("#/") }, "Back"),
+      el("button", { class: "primary", onclick: () => {
+        if (st.done) { st.done = false; st.pos = 1; saveState(set.id, st); }
+        go("#/set/" + encodeURIComponent(set.id) + "/" + (resume ? st.pos : 1));
+      } }, resume ? "Keep going (#" + st.pos + ")" : (st.done ? "Look again" : "I'm ready"))));
+    render(...kids);
+  }
+
+  function question(set, n) {
+    const item = set.items[n - 1];
+    // Always re-read state before writing, so a screen never overwrites newer state with a stale copy.
+    function update(fn) { const s = loadState(set.id); fn(s); saveState(set.id, s); }
+    update(s => { s.pos = n; });
+    const w = itemWidget(item);
+    w.set(loadState(set.id).answers[n]);
+    const base = "#/set/" + encodeURIComponent(set.id) + "/";
+    let leaving = false; // once we navigate away, late keystrokes must not touch this question
+    function store() { if (!leaving) update(s => { s.answers[n] = w.get(); }); }
+    w.node.addEventListener("input", store);
+    function leave(to, keep) {
+      if (keep) store(); else update(s => { delete s.answers[n]; });
+      leaving = true;
+      if (document.activeElement) document.activeElement.blur();
+      go(base + to);
+    }
+    const move = to => leave(to, true);
+    const last = n === set.items.length;
+    if (set.mode === "practice") return practiceQuestion(set, n, item, w, update, leave, last);
+    const figure = item.figure ? el("div", { class: "figure" }) : null;
+    if (figure) figure.innerHTML = item.figure; // figures are authored by us and validated before publishing
+    render(
+      el("div", { class: "tag" }, tagText(set, n)),
+      el("div", { class: "progress" }, el("div", { style: "width:" + (100 * (n - 1) / set.items.length) + "%" })),
+      el("div", { class: "card" },
+        el("div", { class: "question" }, item.text),
+        figure,
+        el("div", { class: "answer" }, w.node)),
+      el("div", { class: "nav" },
+        el("button", { onclick: () => move(n > 1 ? n - 1 : "") }, "Back"),
+        el("button", { onclick: () => leave(last ? "done" : n + 1, false) }, "Skip"),
+        el("button", { class: "primary", onclick: () => move(last ? "done" : n + 1) }, last ? "Finish" : "Next")));
+    w.focus();
+  }
+
+  // Practice: Check shows right/wrong at once; a wrong answer gets one more try, then the key is shown.
+  function practiceQuestion(set, n, item, w, update, leave, last) {
+    const fb = el("div");
+    const nav = el("div", { class: "nav" });
+    const figure = item.figure ? el("div", { class: "figure" }) : null;
+    if (figure) figure.innerHTML = item.figure; // authored by us, validated before publishing
+    function status() {
+      const s = loadState(set.id);
+      const tries = s.tries[n] || 0;
+      return { tries, ok: s.result[n] === true, finished: tries >= 1 && (s.result[n] === true || tries >= 2) };
+    }
+    function refresh() {
+      const st = status();
+      fb.replaceChildren();
+      if (st.finished) {
+        w.node.querySelectorAll("input,button").forEach(x => { x.disabled = true; });
+        if (st.ok) fb.append(el("div", { class: "feedback ok" }, "✓ Correct!"));
+        else fb.append(el("div", { class: "feedback bad" }, "✗ Not quite. The answer is ",
+          el("span", { class: "key" }, window.AMCheck.answerText(item)), "."));
+      } else if (st.tries === 1) {
+        fb.append(el("div", { class: "feedback bad" }, "✗ Not quite. Have another go!"));
+      }
+      const back = el("button", { onclick: () => leave(n > 1 ? n - 1 : "", true) }, "Back");
+      const main = st.finished
+        ? el("button", { class: "primary", onclick: () => leave(last ? "done" : n + 1, true) }, last ? "Finish" : "Next")
+        : el("button", { class: "primary", onclick: check }, "Check");
+      const skip = st.tries === 0 ? el("button", { onclick: () => leave(last ? "done" : n + 1, false) }, "Skip") : null;
+      nav.replaceChildren(...[back, skip, main].filter(Boolean));
+    }
+    function check() {
+      if (status().finished) return;
+      const raw = w.get();
+      if (!complete(raw)) { fb.replaceChildren(el("div", { class: "feedback bad" }, "Fill in every box first.")); return; }
+      const prev = loadState(set.id);
+      if (prev.tries[n] >= 1 && JSON.stringify(raw) === JSON.stringify(prev.first[n])) {
+        fb.replaceChildren(el("div", { class: "feedback bad" }, "Change your answer first."));
+        return;
+      }
+      update(s => {
+        s.tries[n] = (s.tries[n] || 0) + 1;
+        if (!(n in s.first)) s.first[n] = raw; // the first answer is never overwritten
+        s.answers[n] = raw;
+        s.result[n] = window.AMCheck.isCorrect(item, raw);
+      });
+      refresh();
+    }
+    render(
+      el("div", { class: "tag" }, tagText(set, n)),
+      el("div", { class: "progress" }, el("div", { style: "width:" + (100 * (n - 1) / set.items.length) + "%" })),
+      el("div", { class: "card" },
+        el("div", { class: "question" }, item.text),
+        figure,
+        el("div", { class: "answer" }, w.node),
+        fb),
+      nav);
+    refresh();
+    w.focus();
+  }
+
+  function done(set) {
+    const st = loadState(set.id);
+    st.done = true; saveState(set.id, st);
+    const total = set.items.length;
+    const count = set.items.filter(it => answered(st.answers[it.n])).length;
+    const skipped = set.items.filter(it => !answered(st.answers[it.n])).map(it => "#" + it.n);
+    const practice = set.mode === "practice";
+    const firstOk = practice
+      ? set.items.filter(it => answered(st.first[it.n]) && window.AMCheck.isCorrect(it, st.first[it.n])).length : 0;
+    render(
+      el("div", { class: "tag" }, "Set " + set.id),
+      el("h1", {}, "All done! 🎉"),
+      el("div", { class: "card" },
+        el("p", { class: "big" }, "Ask a grown-up to take a photo of your paper."),
+        practice ? el("p", { class: "big" }, "First try: " + firstOk + " / " + total) : null,
+        el("p", {}, "You answered " + count + " of " + total + " questions."),
+        practice ? el("p", { class: "reminder" },
+          "If you fixed an answer, write the corrected answer on your paper next to your first answer. Do not erase your first answer.") : null,
+        skipped.length ? el("p", { class: "muted" }, "Skipped: " + skipped.join(", ")) : null),
+      el("div", { class: "nav" },
+        el("button", { onclick: () => go("#/set/" + encodeURIComponent(set.id) + "/" + total) }, "Back"),
+        el("button", { class: "primary", onclick: () => go("#/") }, "Home")));
+  }
+
+  async function route() {
+    const parts = location.hash.replace(/^#\/?/, "").split("/").map(decodeURIComponent);
+    lessonHref = null;
+    try {
+      if (parts[0] !== "set" || !parts[1]) return home();
+      const set = await getSet(parts[1]);
+      lessonHref = await lessonFor(set.id);
+      if (!parts[2]) return start(set);
+      if (parts[2] === "done") return done(set);
+      const n = parseInt(parts[2], 10);
+      if (!(n >= 1 && n <= set.items.length)) return start(set);
+      return question(set, n);
+    } catch (e) {
+      render(el("h1", {}, "Oops"), el("p", { class: "error" }, "Could not load this set."),
+        el("div", { class: "nav" }, el("button", { onclick: () => go("#/") }, "Home")));
+    }
+  }
+
+  window.addEventListener("hashchange", route);
+  route();
+})();
+</script>
+</body>
+</html>
