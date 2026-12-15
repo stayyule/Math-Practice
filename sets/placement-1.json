@@ -1,0 +1,146 @@
+{
+  "id": "placement-1",
+  "title": "Placement Test 1",
+  "mode": "placement",
+  "created": "2026-12-05",
+  "items": [
+    {
+      "n": 1,
+      "node": "add.4digit",
+      "text": "Work out: 3456 + 2378",
+      "answerType": "integer",
+      "check": "3456 + 2378",
+      "answer": 5834
+    },
+    {
+      "n": 2,
+      "node": "area.rect",
+      "text": "A rectangle is 9 cm long and 6 cm wide. What is its area?",
+      "answerType": "integer",
+      "unit": "cm²",
+      "check": "9 * 6",
+      "answer": 54
+    },
+    {
+      "n": 3,
+      "node": "mul.3by1",
+      "text": "Work out: 236 × 4",
+      "answerType": "integer",
+      "check": "236 * 4",
+      "answer": 944
+    },
+    {
+      "n": 4,
+      "node": "st.bar-graph",
+      "text": "The bar graph shows how many books four children read in a month.\nHow many books did Ben read?",
+      "answerType": "integer",
+      "unit": "books",
+      "check": "40",
+      "figure": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 360 270' width='360' height='270' font-family='sans-serif' font-size='13'><text x='190' y='20' text-anchor='middle' font-weight='bold'>Books read in a month</text><g stroke='#ddd'><line x1='50' y1='200' x2='340' y2='200'/><line x1='50' y1='180' x2='340' y2='180'/><line x1='50' y1='160' x2='340' y2='160'/><line x1='50' y1='140' x2='340' y2='140'/><line x1='50' y1='120' x2='340' y2='120'/><line x1='50' y1='100' x2='340' y2='100'/><line x1='50' y1='80' x2='340' y2='80'/><line x1='50' y1='60' x2='340' y2='60'/><line x1='50' y1='40' x2='340' y2='40'/></g><g fill='#5b8fd6'><rect x='75' y='120' width='40' height='100'/><rect x='145' y='60' width='40' height='160'/><rect x='215' y='160' width='40' height='60'/><rect x='285' y='100' width='40' height='120'/></g><g stroke='#333' stroke-width='1.5'><line x1='50' y1='30' x2='50' y2='220'/><line x1='50' y1='220' x2='340' y2='220'/></g><g text-anchor='end'><text x='44' y='224'>0</text><text x='44' y='184'>10</text><text x='44' y='144'>20</text><text x='44' y='104'>30</text><text x='44' y='64'>40</text></g><g text-anchor='middle'><text x='95' y='240'>Ana</text><text x='165' y='240'>Ben</text><text x='235' y='240'>Cal</text><text x='305' y='240'>Dee</text></g><text x='14' y='130' transform='rotate(-90 14 130)' text-anchor='middle'>Number of books</text></svg>",
+      "answer": 40
+    },
+    {
+      "n": 5,
+      "node": "frac.simplest",
+      "text": "Write 6/9 in its simplest form.",
+      "answerType": "fraction",
+      "match": "simplest",
+      "check": "Fraction(6, 9)",
+      "answer": "2/3"
+    },
+    {
+      "n": 6,
+      "node": "geo.angles-concept",
+      "text": "How many right angles does this shape have?",
+      "answerType": "integer",
+      "unit": "right angles",
+      "check": "3",
+      "figure": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 180' width='220' height='180'><polygon points='20,20 200,20 200,100 140,160 20,160' fill='#f3e6c4' stroke='#333' stroke-width='3' stroke-linejoin='round'/></svg>",
+      "answer": 3
+    },
+    {
+      "n": 7,
+      "node": "div.3by1",
+      "text": "Work out: 852 ÷ 6",
+      "answerType": "integer",
+      "check": "852 / 6",
+      "answer": 142
+    },
+    {
+      "n": 8,
+      "node": "add.4digit",
+      "text": "Work out: 5004 − 1867",
+      "answerType": "integer",
+      "check": "5004 - 1867",
+      "answer": 3137
+    },
+    {
+      "n": 9,
+      "node": "area.rect",
+      "text": "A rectangle is 7 cm wide. Its length is 3 cm more than its width. What is the area of the rectangle?",
+      "answerType": "integer",
+      "unit": "cm²",
+      "check": "7 * (7 + 3)",
+      "answer": 70
+    },
+    {
+      "n": 10,
+      "node": "frac.simplest",
+      "text": "What fraction of the bar is shaded? Give your answer in its simplest form.",
+      "answerType": "fraction",
+      "match": "simplest",
+      "check": "Fraction(6, 8)",
+      "figure": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 324 54' width='324' height='54'><g stroke='#333' stroke-width='2'><rect x='2' y='2' width='40' height='50' fill='#7ab'/><rect x='42' y='2' width='40' height='50' fill='#fff'/><rect x='82' y='2' width='40' height='50' fill='#7ab'/><rect x='122' y='2' width='40' height='50' fill='#7ab'/><rect x='162' y='2' width='40' height='50' fill='#7ab'/><rect x='202' y='2' width='40' height='50' fill='#fff'/><rect x='242' y='2' width='40' height='50' fill='#7ab'/><rect x='282' y='2' width='40' height='50' fill='#7ab'/></g></svg>",
+      "answer": "3/4"
+    },
+    {
+      "n": 11,
+      "node": "mul.3by1",
+      "text": "A box holds 175 beads. How many beads are there in 6 such boxes?",
+      "answerType": "integer",
+      "unit": "beads",
+      "check": "175 * 6",
+      "answer": 1050
+    },
+    {
+      "n": 12,
+      "node": "geo.angles-concept",
+      "text": "How many angles of this shape are greater than a right angle?",
+      "answerType": "integer",
+      "unit": "angles",
+      "check": "3",
+      "figure": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 190' width='220' height='190'><polygon points='110,40 200,90 200,170 20,170 20,90' fill='#e3eedb' stroke='#333' stroke-width='3' stroke-linejoin='round'/></svg>",
+      "answer": 3
+    },
+    {
+      "n": 13,
+      "node": "st.bar-graph",
+      "text": "The bar graph shows how many books four children read in a month.\nHow many books did the four children read altogether?",
+      "answerType": "integer",
+      "unit": "books",
+      "check": "25 + 40 + 15 + 30",
+      "figure": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 360 270' width='360' height='270' font-family='sans-serif' font-size='13'><text x='190' y='20' text-anchor='middle' font-weight='bold'>Books read in a month</text><g stroke='#ddd'><line x1='50' y1='200' x2='340' y2='200'/><line x1='50' y1='180' x2='340' y2='180'/><line x1='50' y1='160' x2='340' y2='160'/><line x1='50' y1='140' x2='340' y2='140'/><line x1='50' y1='120' x2='340' y2='120'/><line x1='50' y1='100' x2='340' y2='100'/><line x1='50' y1='80' x2='340' y2='80'/><line x1='50' y1='60' x2='340' y2='60'/><line x1='50' y1='40' x2='340' y2='40'/></g><g fill='#5b8fd6'><rect x='75' y='120' width='40' height='100'/><rect x='145' y='60' width='40' height='160'/><rect x='215' y='160' width='40' height='60'/><rect x='285' y='100' width='40' height='120'/></g><g stroke='#333' stroke-width='1.5'><line x1='50' y1='30' x2='50' y2='220'/><line x1='50' y1='220' x2='340' y2='220'/></g><g text-anchor='end'><text x='44' y='224'>0</text><text x='44' y='184'>10</text><text x='44' y='144'>20</text><text x='44' y='104'>30</text><text x='44' y='64'>40</text></g><g text-anchor='middle'><text x='95' y='240'>Ana</text><text x='165' y='240'>Ben</text><text x='235' y='240'>Cal</text><text x='305' y='240'>Dee</text></g><text x='14' y='130' transform='rotate(-90 14 130)' text-anchor='middle'>Number of books</text></svg>",
+      "answer": 110
+    },
+    {
+      "n": 14,
+      "node": "div.3by1",
+      "text": "A baker has 437 cookies. She packs them into bags of 8.\nHow many bags can she fill completely, and how many cookies are left over?\n(Type the number of full bags in the first box and the cookies left over in the second box.)",
+      "answerType": "remainder",
+      "check": "divmod(437, 8)",
+      "answer": [
+        54,
+        5
+      ]
+    },
+    {
+      "n": 15,
+      "node": "wp.bar-multiples",
+      "text": "Sam has 4 times as many stamps as Mia. They have 365 stamps altogether. How many stamps does Sam have?",
+      "answerType": "integer",
+      "unit": "stamps",
+      "check": "365 // (4 + 1) * 4",
+      "answer": 292
+    }
+  ]
+}

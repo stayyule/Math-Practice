@@ -1,0 +1,142 @@
+{
+  "id": "placement-2",
+  "title": "Placement Test 2",
+  "mode": "placement",
+  "created": "2026-12-13",
+  "items": [
+    {
+      "n": 1,
+      "node": "mul.tables-6-7-8-9",
+      "text": "Work out: 7 × 8",
+      "answerType": "integer",
+      "check": "7 * 8",
+      "answer": 56
+    },
+    {
+      "n": 2,
+      "node": "geo.2d-shapes",
+      "text": "How many sides does a hexagon have?",
+      "answerType": "integer",
+      "check": "6",
+      "unit": "sides",
+      "answer": 6
+    },
+    {
+      "n": 3,
+      "node": "st.table",
+      "text": "The table shows which pet each child in a class likes best.\nHow many children are in the class altogether?",
+      "answerType": "integer",
+      "check": "18 + 9 + 6 + 12",
+      "unit": "children",
+      "figure": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 190' width='300' height='190' font-family='sans-serif' font-size='15'><rect x='5' y='5' width='130' height='36' fill='#dde8f7' stroke='#333'/><rect x='135' y='5' width='160' height='36' fill='#dde8f7' stroke='#333'/><text x='70' y='29' text-anchor='middle' font-weight='bold'>Pet</text><text x='215' y='29' text-anchor='middle' font-weight='bold'>Number of children</text><rect x='5' y='41' width='130' height='36' fill='#fff' stroke='#333'/><rect x='135' y='41' width='160' height='36' fill='#fff' stroke='#333'/><text x='70' y='65' text-anchor='middle'>Dogs</text><text x='215' y='65' text-anchor='middle'>18</text><rect x='5' y='77' width='130' height='36' fill='#fff' stroke='#333'/><rect x='135' y='77' width='160' height='36' fill='#fff' stroke='#333'/><text x='70' y='101' text-anchor='middle'>Cats</text><text x='215' y='101' text-anchor='middle'>9</text><rect x='5' y='113' width='130' height='36' fill='#fff' stroke='#333'/><rect x='135' y='113' width='160' height='36' fill='#fff' stroke='#333'/><text x='70' y='137' text-anchor='middle'>Fish</text><text x='215' y='137' text-anchor='middle'>6</text><rect x='5' y='149' width='130' height='36' fill='#fff' stroke='#333'/><rect x='135' y='149' width='160' height='36' fill='#fff' stroke='#333'/><text x='70' y='173' text-anchor='middle'>Birds</text><text x='215' y='173' text-anchor='middle'>12</text></svg>",
+      "answer": 45
+    },
+    {
+      "n": 4,
+      "node": "frac.equivalent",
+      "text": "Fill in the missing number:\n2/5 = ☐/20",
+      "answerType": "integer",
+      "check": "2 * 4",
+      "answer": 8
+    },
+    {
+      "n": 5,
+      "node": "area.concept",
+      "text": "Each small square has an area of 1 cm². What is the area of this shape?",
+      "answerType": "integer",
+      "check": "9",
+      "unit": "cm²",
+      "figure": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 170 105' width='170' height='105'><rect x='5' y='5' width='30' height='30' fill='#f3e6c4' stroke='#333' stroke-width='1.5'/><rect x='35' y='5' width='30' height='30' fill='#f3e6c4' stroke='#333' stroke-width='1.5'/><rect x='5' y='35' width='30' height='30' fill='#f3e6c4' stroke='#333' stroke-width='1.5'/><rect x='35' y='35' width='30' height='30' fill='#f3e6c4' stroke='#333' stroke-width='1.5'/><rect x='5' y='65' width='30' height='30' fill='#f3e6c4' stroke='#333' stroke-width='1.5'/><rect x='35' y='65' width='30' height='30' fill='#f3e6c4' stroke='#333' stroke-width='1.5'/><rect x='65' y='65' width='30' height='30' fill='#f3e6c4' stroke='#333' stroke-width='1.5'/><rect x='95' y='65' width='30' height='30' fill='#f3e6c4' stroke='#333' stroke-width='1.5'/><rect x='125' y='65' width='30' height='30' fill='#f3e6c4' stroke='#333' stroke-width='1.5'/></svg>",
+      "answer": 9
+    },
+    {
+      "n": 6,
+      "node": "frac.compare-unit-like",
+      "text": "Which fraction is greater, 1/5 or 1/8?\nType the denominator (the bottom number) of the greater fraction.",
+      "answerType": "integer",
+      "check": "5",
+      "answer": 5
+    },
+    {
+      "n": 7,
+      "node": "mul.4by1-3by2",
+      "text": "Work out: 2347 × 3",
+      "answerType": "integer",
+      "check": "2347 * 3",
+      "answer": 7041
+    },
+    {
+      "n": 8,
+      "node": "geo.2d-shapes",
+      "text": "How many of these shapes have exactly 4 sides?",
+      "answerType": "integer",
+      "check": "4",
+      "unit": "shapes",
+      "figure": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 680 110' width='680' height='110'><g fill='#f3e6c4' stroke='#333' stroke-width='3' stroke-linejoin='round'><polygon points='20,90 60,20 100,90'/><rect x='120' y='30' width='60' height='60'/><circle cx='230' cy='60' r='32'/><rect x='280' y='40' width='90' height='45'/><polygon points='420,22 456,48 442,92 398,92 384,48'/><polygon points='510,20 550,60 510,100 470,60'/><polygon points='575,90 595,35 635,35 655,90'/></g></svg>",
+      "answer": 4
+    },
+    {
+      "n": 9,
+      "node": "st.table",
+      "text": "The table shows which pet each child in a class likes best.\nThe number of children who chose cats and birds together is how many more than the number who chose fish?",
+      "answerType": "integer",
+      "check": "(9 + 12) - 6",
+      "figure": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 190' width='300' height='190' font-family='sans-serif' font-size='15'><rect x='5' y='5' width='130' height='36' fill='#dde8f7' stroke='#333'/><rect x='135' y='5' width='160' height='36' fill='#dde8f7' stroke='#333'/><text x='70' y='29' text-anchor='middle' font-weight='bold'>Pet</text><text x='215' y='29' text-anchor='middle' font-weight='bold'>Number of children</text><rect x='5' y='41' width='130' height='36' fill='#fff' stroke='#333'/><rect x='135' y='41' width='160' height='36' fill='#fff' stroke='#333'/><text x='70' y='65' text-anchor='middle'>Dogs</text><text x='215' y='65' text-anchor='middle'>18</text><rect x='5' y='77' width='130' height='36' fill='#fff' stroke='#333'/><rect x='135' y='77' width='160' height='36' fill='#fff' stroke='#333'/><text x='70' y='101' text-anchor='middle'>Cats</text><text x='215' y='101' text-anchor='middle'>9</text><rect x='5' y='113' width='130' height='36' fill='#fff' stroke='#333'/><rect x='135' y='113' width='160' height='36' fill='#fff' stroke='#333'/><text x='70' y='137' text-anchor='middle'>Fish</text><text x='215' y='137' text-anchor='middle'>6</text><rect x='5' y='149' width='130' height='36' fill='#fff' stroke='#333'/><rect x='135' y='149' width='160' height='36' fill='#fff' stroke='#333'/><text x='70' y='173' text-anchor='middle'>Birds</text><text x='215' y='173' text-anchor='middle'>12</text></svg>",
+      "answer": 15
+    },
+    {
+      "n": 10,
+      "node": "div.4by1",
+      "text": "Work out: 4236 ÷ 6",
+      "answerType": "integer",
+      "check": "4236 / 6",
+      "answer": 706
+    },
+    {
+      "n": 11,
+      "node": "area.concept",
+      "text": "The shape is made of small squares. How many more small squares are needed to fill the big 4 by 4 square (the dashed outline)?",
+      "answerType": "integer",
+      "check": "16 - 10",
+      "unit": "squares",
+      "figure": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 130 130' width='130' height='130'><rect x='5' y='5' width='30' height='30' fill='#f3e6c4' stroke='#333' stroke-width='1.5'/><rect x='5' y='35' width='30' height='30' fill='#f3e6c4' stroke='#333' stroke-width='1.5'/><rect x='5' y='65' width='30' height='30' fill='#f3e6c4' stroke='#333' stroke-width='1.5'/><rect x='5' y='95' width='30' height='30' fill='#f3e6c4' stroke='#333' stroke-width='1.5'/><rect x='35' y='35' width='30' height='30' fill='#f3e6c4' stroke='#333' stroke-width='1.5'/><rect x='35' y='65' width='30' height='30' fill='#f3e6c4' stroke='#333' stroke-width='1.5'/><rect x='35' y='95' width='30' height='30' fill='#f3e6c4' stroke='#333' stroke-width='1.5'/><rect x='65' y='65' width='30' height='30' fill='#f3e6c4' stroke='#333' stroke-width='1.5'/><rect x='65' y='95' width='30' height='30' fill='#f3e6c4' stroke='#333' stroke-width='1.5'/><rect x='95' y='95' width='30' height='30' fill='#f3e6c4' stroke='#333' stroke-width='1.5'/><rect x='5' y='5' width='120' height='120' fill='none' stroke='#333' stroke-width='2.5' stroke-dasharray='6 4'/></svg>",
+      "answer": 6
+    },
+    {
+      "n": 12,
+      "node": "frac.equivalent",
+      "text": "Fill in the missing number:\n3/4 = 9/☐",
+      "answerType": "integer",
+      "check": "9 * 4 / 3",
+      "answer": 12
+    },
+    {
+      "n": 13,
+      "node": "mul.4by1-3by2",
+      "text": "Work out: 126 × 34",
+      "answerType": "integer",
+      "check": "126 * 34",
+      "answer": 4284
+    },
+    {
+      "n": 14,
+      "node": "area.rect",
+      "text": "A rectangle is 5 cm wide. Its length is 4 cm more than its width. What is the area of the rectangle?",
+      "answerType": "integer",
+      "check": "5 * (5 + 4)",
+      "unit": "cm²",
+      "answer": 45
+    },
+    {
+      "n": 15,
+      "node": "div.4by1",
+      "text": "A farmer has 2507 eggs. He packs them into boxes of 4.\nHow many boxes can he fill completely, and how many eggs are left over?\n(Type the number of full boxes in the first box and the eggs left over in the second box.)",
+      "answerType": "remainder",
+      "check": "divmod(2507, 4)",
+      "answer": [
+        626,
+        3
+      ]
+    }
+  ]
+}
