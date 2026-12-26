@@ -1,0 +1,46 @@
+[
+  {
+    "id": "class-2026-12-28",
+    "title": "Class: multiplying bigger numbers",
+    "mode": "practice",
+    "created": "2026-12-24",
+    "count": 12,
+    "lesson": "classes/2026-12-28/index.html"
+  },
+  {
+    "id": "placement-4",
+    "title": "Placement Test 4",
+    "mode": "placement",
+    "created": "2026-12-19",
+    "count": 15
+  },
+  {
+    "id": "class-2026-12-21",
+    "title": "Class: fractions of a set",
+    "mode": "practice",
+    "created": "2026-12-19",
+    "count": 12,
+    "lesson": "classes/2026-12-21/index.html"
+  },
+  {
+    "id": "placement-3",
+    "title": "Placement Test 3",
+    "mode": "placement",
+    "created": "2026-12-15",
+    "count": 15
+  },
+  {
+    "id": "placement-2",
+    "title": "Placement Test 2",
+    "mode": "placement",
+    "created": "2026-12-13",
+    "count": 15
+  },
+  {
+    "id": "placement-1",
+    "title": "Placement Test 1",
+    "mode": "placement",
+    "created": "2026-12-05",
+    "count": 15
+  }
+]

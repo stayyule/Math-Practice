@@ -1,0 +1,138 @@
+{
+  "id": "placement-3",
+  "title": "Placement Test 3",
+  "mode": "placement",
+  "created": "2026-12-15",
+  "items": [
+    {
+      "n": 1,
+      "node": "frac.part-whole",
+      "text": "A pizza is cut into 8 equal slices. Ana eats 3 slices.\nWhat fraction of the pizza did Ana eat?",
+      "answerType": "fraction",
+      "check": "Fraction(3, 8)",
+      "match": "exact",
+      "answer": "3/8"
+    },
+    {
+      "n": 2,
+      "node": "wp.bar-multiples",
+      "text": "Sam has 36 stickers. Mia has 9 stickers.\nHow many more stickers does Sam have than Mia?",
+      "answerType": "integer",
+      "check": "36 - 9",
+      "unit": "stickers",
+      "answer": 27
+    },
+    {
+      "n": 3,
+      "node": "comp.pattern-periodic",
+      "text": "The numbers 3, 8, 1, 6 repeat in this order:\n3, 8, 1, 6, 3, 8, 1, 6, 3, 8, ...\nWhat is the 50th number?",
+      "answerType": "integer",
+      "check": "8",
+      "answer": 8
+    },
+    {
+      "n": 4,
+      "node": "frac.compare-unit-like",
+      "text": "Jo and Kim each have an identical chocolate bar. Jo eats 1/3 of his bar. Kim eats 1/7 of her bar.\nWho ate more? Type 1 if Jo ate more, or 2 if Kim ate more.",
+      "answerType": "integer",
+      "check": "1",
+      "answer": 1
+    },
+    {
+      "n": 5,
+      "node": "comp.wp-intervals",
+      "text": "Posts are placed along a straight path, one every 5 metres. There is a post at each end of the path. The path is 40 metres long.\nHow many posts are there altogether?",
+      "answerType": "integer",
+      "check": "40 // 5 + 1",
+      "unit": "posts",
+      "answer": 9
+    },
+    {
+      "n": 6,
+      "node": "wp.bar-part-whole",
+      "text": "Tom, Sue and Raj have 156 stickers altogether. Tom has 48 stickers and Sue has 59 stickers.\nHow many stickers does Raj have?",
+      "answerType": "integer",
+      "check": "156 - 48 - 59",
+      "unit": "stickers",
+      "answer": 49
+    },
+    {
+      "n": 7,
+      "node": "comp.count-multiply",
+      "text": "A shop has 6 different T-shirts and 7 different pairs of shorts. An outfit is one T-shirt and one pair of shorts.\nHow many different outfits can be made?",
+      "answerType": "integer",
+      "check": "6 * 7",
+      "unit": "outfits",
+      "answer": 42
+    },
+    {
+      "n": 8,
+      "node": "comp.num-missing-digits",
+      "text": "Find the missing digit. The ☐ stands for one digit.\n4☐8 + 275 = 703",
+      "answerType": "integer",
+      "check": "(703 - 275 - 408) / 10",
+      "answer": 2
+    },
+    {
+      "n": 9,
+      "node": "frac.compare-unit-like",
+      "text": "Which of these fractions is the smallest?\n5/12, 1/12, 9/12\nType the numerator (the top number) of the smallest fraction.",
+      "answerType": "integer",
+      "check": "1",
+      "answer": 1
+    },
+    {
+      "n": 10,
+      "node": "fm.factors",
+      "text": "How many factors does 12 have?",
+      "answerType": "integer",
+      "check": "6",
+      "unit": "factors",
+      "answer": 6
+    },
+    {
+      "n": 11,
+      "node": "wp.bar-part-whole",
+      "text": "A shop sold 128 apples on Monday. On Tuesday it sold 35 fewer apples than on Monday.\nHow many apples did it sell on the two days altogether?",
+      "answerType": "integer",
+      "check": "128 + (128 - 35)",
+      "unit": "apples",
+      "answer": 221
+    },
+    {
+      "n": 12,
+      "node": "comp.count-multiply",
+      "text": "A café meal has 1 main, 1 drink and 1 dessert. There are 3 mains, 4 drinks and 2 desserts to choose from.\nHow many different meals are possible?",
+      "answerType": "integer",
+      "check": "3 * 4 * 2",
+      "unit": "meals",
+      "answer": 24
+    },
+    {
+      "n": 13,
+      "node": "comp.wp-intervals",
+      "text": "A carpenter cuts a long plank into 7 pieces. Each cut takes 3 minutes, and he does not rest between cuts.\nHow many minutes does it take to cut the plank?",
+      "answerType": "integer",
+      "check": "(7 - 1) * 3",
+      "unit": "minutes",
+      "answer": 18
+    },
+    {
+      "n": 14,
+      "node": "comp.num-missing-digits",
+      "text": "Find the missing digit. The ☐ stands for one digit.\n3☐ × 6 = 222",
+      "answerType": "integer",
+      "check": "222 / 6 - 30",
+      "answer": 7
+    },
+    {
+      "n": 15,
+      "node": "comp.pattern-periodic",
+      "text": "The letters A, B, C, D, E repeat in this order:\nA B C D E A B C D E A B C D E ...\nHow many times does the letter C appear in the first 62 letters?",
+      "answerType": "integer",
+      "check": "62 // 5",
+      "unit": "times",
+      "answer": 12
+    }
+  ]
+}

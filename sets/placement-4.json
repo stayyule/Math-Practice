@@ -1,0 +1,140 @@
+{
+  "id": "placement-4",
+  "title": "Placement Test 4",
+  "mode": "placement",
+  "created": "2026-12-19",
+  "items": [
+    {
+      "n": 1,
+      "node": "num.compare-1000",
+      "text": "Which number is the greatest?\n4086, 4608, 4068\nType the greatest number.",
+      "answerType": "integer",
+      "check": "4608",
+      "answer": 4608
+    },
+    {
+      "n": 2,
+      "node": "area.perimeter-rect",
+      "text": "A rectangle is 12 cm long and 5 cm wide.\nWhat is its perimeter?",
+      "answerType": "integer",
+      "check": "2 * (12 + 5)",
+      "unit": "cm",
+      "answer": 34
+    },
+    {
+      "n": 3,
+      "node": "comp.count-list",
+      "text": "Use the digits 2, 5 and 7 to make 2-digit numbers. A digit may be used twice, for example 22 or 57.\nHow many different 2-digit numbers can be made?",
+      "answerType": "integer",
+      "check": "3 * 3",
+      "unit": "numbers",
+      "answer": 9
+    },
+    {
+      "n": 4,
+      "node": "time.duration",
+      "text": "A film starts at 2:45 p.m. and ends at 4:20 p.m.\nHow many minutes long is the film?",
+      "answerType": "integer",
+      "check": "15 + 60 + 20",
+      "unit": "minutes",
+      "answer": 95
+    },
+    {
+      "n": 5,
+      "node": "frac.compare-unit-like",
+      "text": "Mia has 1/4 of a cake. Lee has 1/9 of an identical cake.\nWho has more cake? Type 1 if Mia has more, or 2 if Lee has more.",
+      "answerType": "integer",
+      "check": "1",
+      "answer": 1
+    },
+    {
+      "n": 6,
+      "node": "meas.compound-convert",
+      "text": "A rope is 3 m 45 cm long.\nHow many centimetres is that?",
+      "answerType": "integer",
+      "check": "3 * 100 + 45",
+      "unit": "cm",
+      "answer": 345
+    },
+    {
+      "n": 7,
+      "node": "comp.logic-ordering",
+      "text": "Tom is older than Sam. Sam is older than Uma. Vic is older than Tom.\nHow many of the four children are younger than Tom?",
+      "answerType": "integer",
+      "check": "2",
+      "unit": "children",
+      "answer": 2
+    },
+    {
+      "n": 8,
+      "node": "fm.factors",
+      "text": "How many factors does 18 have?",
+      "answerType": "integer",
+      "check": "6",
+      "unit": "factors",
+      "answer": 6
+    },
+    {
+      "n": 9,
+      "node": "area.perimeter-rect",
+      "text": "The perimeter of a rectangle is 30 cm. Its length is 9 cm.\nWhat is its width?",
+      "answerType": "integer",
+      "check": "30 / 2 - 9",
+      "unit": "cm",
+      "answer": 6
+    },
+    {
+      "n": 10,
+      "node": "comp.count-list",
+      "text": "Use each of the digits 1, 2 and 3 exactly once to make a 3-digit number, for example 132.\nHow many different 3-digit numbers can be made?",
+      "answerType": "integer",
+      "check": "3 * 2 * 1",
+      "unit": "numbers",
+      "answer": 6
+    },
+    {
+      "n": 11,
+      "node": "time.duration",
+      "text": "A train leaves at 11:50 a.m. and arrives at 2:15 p.m.\nHow many minutes does the journey take?",
+      "answerType": "integer",
+      "check": "10 + 120 + 15",
+      "unit": "minutes",
+      "answer": 145
+    },
+    {
+      "n": 12,
+      "node": "meas.compound-convert",
+      "text": "A bag has a mass of 5 kg 70 g.\nHow many grams is that?",
+      "answerType": "integer",
+      "check": "5 * 1000 + 70",
+      "unit": "g",
+      "answer": 5070
+    },
+    {
+      "n": 13,
+      "node": "comp.logic-ordering",
+      "text": "Five children stand in a queue: Lin, Max, Nia, Oz and Pam, in this order from the front. Nobody else is in the queue.\nHow many children are standing between Lin and Pam?",
+      "answerType": "integer",
+      "check": "5 - 2",
+      "unit": "children",
+      "answer": 3
+    },
+    {
+      "n": 14,
+      "node": "fm.factors",
+      "text": "What is the sum of all the factors of 10?",
+      "answerType": "integer",
+      "check": "1 + 2 + 5 + 10",
+      "answer": 18
+    },
+    {
+      "n": 15,
+      "node": "comp.wp-intervals",
+      "text": "A fence is 30 metres long. A post is put in every 6 metres, including one at each end of the fence.\nHow many posts are there?",
+      "answerType": "integer",
+      "check": "30 // 6 + 1",
+      "unit": "posts",
+      "answer": 6
+    }
+  ]
+}

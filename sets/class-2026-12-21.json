@@ -1,0 +1,114 @@
+{
+  "id": "class-2026-12-21",
+  "title": "Class: fractions of a set",
+  "mode": "practice",
+  "created": "2026-12-19",
+  "items": [
+    {
+      "n": 1,
+      "node": "add.within-100",
+      "text": "Tom has 47 stickers. He buys 38 more stickers. How many stickers does Tom have now?",
+      "answerType": "integer",
+      "check": "47 + 38",
+      "answer": 85,
+      "unit": "stickers"
+    },
+    {
+      "n": 2,
+      "node": "frac.of-set",
+      "text": "A box has 12 pencils. 1/3 of the pencils are red. How many red pencils are there?",
+      "answerType": "integer",
+      "check": "12 / 3",
+      "answer": 4,
+      "unit": "pencils"
+    },
+    {
+      "n": 3,
+      "node": "frac.compare-unit-like",
+      "text": "Lily eats 1/6 of a pizza. Ken eats 1/3 of an identical pizza. Who eats more pizza? Type 1 if Lily eats more, or 2 if Ken eats more.",
+      "answerType": "integer",
+      "check": "2",
+      "answer": 2
+    },
+    {
+      "n": 4,
+      "node": "frac.of-set",
+      "text": "There are 20 children in a class. 3/4 of the children walk to school. How many children walk to school?",
+      "answerType": "integer",
+      "check": "20 / 4 * 3",
+      "answer": 15,
+      "unit": "children"
+    },
+    {
+      "n": 5,
+      "node": "add.concept",
+      "text": "Ben had some marbles. He lost 24 marbles and now has 36 marbles. How many marbles did Ben have at first?",
+      "answerType": "integer",
+      "check": "36 + 24",
+      "answer": 60,
+      "unit": "marbles"
+    },
+    {
+      "n": 6,
+      "node": "wp.bar-part-whole",
+      "text": "A shop sold 72 apples. It sold 25 fewer pears than apples. How many apples and pears did the shop sell altogether?",
+      "answerType": "integer",
+      "check": "72 + (72 - 25)",
+      "answer": 119,
+      "unit": "fruits"
+    },
+    {
+      "n": 7,
+      "node": "frac.of-set",
+      "text": "A ribbon is 56 cm long. Hana uses 3/7 of the ribbon to make a bow. How many centimetres of ribbon does she use?",
+      "answerType": "integer",
+      "check": "56 / 7 * 3",
+      "answer": 24,
+      "unit": "cm"
+    },
+    {
+      "n": 8,
+      "node": "area.rect",
+      "text": "The width of a rectangle is 6 cm. Its length is 3 cm more than its width. What is the area of the rectangle, in square centimetres?",
+      "answerType": "integer",
+      "check": "6 * (6 + 3)",
+      "answer": 54,
+      "unit": "square centimetres"
+    },
+    {
+      "n": 9,
+      "node": "frac.of-set",
+      "text": "A farm has 30 animals. 2/5 of the animals are sheep. The rest are goats. How many goats are there?",
+      "answerType": "integer",
+      "check": "30 - 30 / 5 * 2",
+      "answer": 18,
+      "unit": "goats"
+    },
+    {
+      "n": 10,
+      "node": "comp.count-multiply",
+      "text": "Leo has 4 hats and 3 scarves. He wears one hat and one scarf each day. How many different ways can he choose a hat and a scarf?",
+      "answerType": "integer",
+      "check": "4 * 3",
+      "answer": 12
+    },
+    {
+      "n": 11,
+      "node": "add.3digit",
+      "text": "A shop had 532 apples. It sold 276 apples. How many apples are left?",
+      "answerType": "integer",
+      "check": "532 - 276",
+      "answer": 256,
+      "unit": "apples"
+    },
+    {
+      "n": 12,
+      "node": "frac.of-set",
+      "text": "Jay had 40 stamps. He gave 1/4 of his stamps to Kim and 1/8 of his stamps to Lee. How many stamps does Jay have left?",
+      "answerType": "integer",
+      "check": "40 - 40 / 4 - 40 / 8",
+      "answer": 25,
+      "unit": "stamps"
+    }
+  ]
+}
