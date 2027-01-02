@@ -1,0 +1,110 @@
+{
+  "id": "class-2026-12-28",
+  "title": "Class: multiplying bigger numbers",
+  "mode": "practice",
+  "created": "2026-12-24",
+  "items": [
+    {
+      "n": 1,
+      "node": "mul.4by1-3by2",
+      "text": "Work out 2134 × 3.",
+      "answerType": "integer",
+      "check": "2134 * 3",
+      "answer": 6402
+    },
+    {
+      "n": 2,
+      "node": "add.within-20",
+      "text": "There are 14 birds on a tree. 6 birds fly away. How many birds are left on the tree?",
+      "answerType": "integer",
+      "check": "14 - 6",
+      "answer": 8,
+      "unit": "birds"
+    },
+    {
+      "n": 3,
+      "node": "mul.4by1-3by2",
+      "text": "Work out 1856 × 4.",
+      "answerType": "integer",
+      "check": "1856 * 4",
+      "answer": 7424
+    },
+    {
+      "n": 4,
+      "node": "wp.bar-part-whole",
+      "text": "Sam has 145 stamps. Amy has 38 more stamps than Sam. How many stamps do Sam and Amy have altogether?",
+      "answerType": "integer",
+      "check": "145 + (145 + 38)",
+      "answer": 328,
+      "unit": "stamps"
+    },
+    {
+      "n": 5,
+      "node": "mul.4by1-3by2",
+      "text": "A bakery bakes 1275 buns every day. How many buns does it bake in 6 days?",
+      "answerType": "integer",
+      "check": "1275 * 6",
+      "answer": 7650,
+      "unit": "buns"
+    },
+    {
+      "n": 6,
+      "node": "comp.count-multiply",
+      "text": "Ella has 3 T-shirts, 2 pairs of shorts and 2 caps. She wears one T-shirt, one pair of shorts and one cap. How many different outfits can she make?",
+      "answerType": "integer",
+      "check": "3 * 2 * 2",
+      "answer": 12
+    },
+    {
+      "n": 7,
+      "node": "mul.4by1-3by2",
+      "text": "Work out 124 × 23.",
+      "answerType": "integer",
+      "check": "124 * 23",
+      "answer": 2852
+    },
+    {
+      "n": 8,
+      "node": "mul.concept",
+      "text": "There are 6 boxes. Each box has 4 cakes. How many cakes are there altogether?",
+      "answerType": "integer",
+      "check": "6 * 4",
+      "answer": 24,
+      "unit": "cakes"
+    },
+    {
+      "n": 9,
+      "node": "area.rect",
+      "text": "A rectangle is 7 cm wide. Its length is twice its width. What is the area of the rectangle, in square centimetres?",
+      "answerType": "integer",
+      "check": "7 * (7 * 2)",
+      "answer": 98,
+      "unit": "square centimetres"
+    },
+    {
+      "n": 10,
+      "node": "mul.4by1-3by2",
+      "text": "A shop has 312 boxes of pencils. Each box holds 15 pencils. How many pencils does the shop have?",
+      "answerType": "integer",
+      "check": "312 * 15",
+      "answer": 4680,
+      "unit": "pencils"
+    },
+    {
+      "n": 11,
+      "node": "frac.compare-unit-like",
+      "text": "Fill in the missing whole number so that the sentence is true:\n1/☐ is greater than 1/4 but smaller than 1/2.",
+      "answerType": "integer",
+      "check": "3",
+      "answer": 3
+    },
+    {
+      "n": 12,
+      "node": "mul.div-relationship",
+      "text": "Fill in the missing number:\n7 × ☐ = 56",
+      "answerType": "integer",
+      "check": "56 / 7",
+      "answer": 8
+    }
+  ]
+}

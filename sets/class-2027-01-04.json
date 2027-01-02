@@ -1,0 +1,123 @@
+{
+  "id": "class-2027-01-04",
+  "title": "Class: perimeter",
+  "mode": "practice",
+  "created": "2026-12-31",
+  "items": [
+    {
+      "n": 1,
+      "node": "area.perimeter-rect",
+      "text": "The square has sides of 8 cm. What is its perimeter?",
+      "answerType": "integer",
+      "check": "8 * 4",
+      "answer": 32,
+      "unit": "cm",
+      "figure": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 264 224' width='264' role='img' aria-label='Square with sides 8 cm' font-family='sans-serif' font-size='18'><rect x='60' y='30' width='144' height='144' fill='#e8f1fb' stroke='#333' stroke-width='3'/><text x='132.0' y='204' text-anchor='middle'>8 cm</text><text x='50' y='108.0' text-anchor='end'>8 cm</text></svg>"
+    },
+    {
+      "n": 2,
+      "node": "mul.tables-2-3-4-5-10",
+      "text": "There are 8 bags. Each bag has 5 oranges. How many oranges are there altogether?",
+      "answerType": "integer",
+      "check": "8 * 5",
+      "answer": 40,
+      "unit": "oranges"
+    },
+    {
+      "n": 3,
+      "node": "area.perimeter-rect",
+      "text": "The rectangle is 13 cm long and 6 cm wide. What is its perimeter?",
+      "answerType": "integer",
+      "check": "2 * (13 + 6)",
+      "answer": 38,
+      "unit": "cm",
+      "figure": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 354 188' width='354' role='img' aria-label='Rectangle 13 cm by 6 cm' font-family='sans-serif' font-size='18'><rect x='60' y='30' width='234' height='108' fill='#e8f1fb' stroke='#333' stroke-width='3'/><text x='177.0' y='168' text-anchor='middle'>13 cm</text><text x='50' y='90.0' text-anchor='end'>6 cm</text></svg>"
+    },
+    {
+      "n": 4,
+      "node": "mul.4by1-3by2",
+      "text": "Work out 2748 × 6.",
+      "answerType": "integer",
+      "check": "2748 * 6",
+      "answer": 16488
+    },
+    {
+      "n": 5,
+      "node": "area.perimeter-rect",
+      "text": "All the corners of this figure are right angles. What is its perimeter?",
+      "answerType": "integer",
+      "check": "10 + 7 + 4 + 3 + (10 - 4) + (7 - 3)",
+      "answer": 34,
+      "unit": "cm",
+      "figure": "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 390 248' width='390' role='img' aria-label='L-shaped figure' font-family='sans-serif' font-size='18'><polygon points='70,30 166,30 166,102 310,102 310,198 70,198' fill='#e8f1fb' stroke='#333' stroke-width='3'/><text x='190.0' y='226' text-anchor='middle'>10 cm</text><text x='60' y='120.0' text-anchor='end'>7 cm</text><text x='118.0' y='22' text-anchor='middle'>4 cm</text><text x='158' y='72.0' text-anchor='end'>3 cm</text></svg>"
+    },
+    {
+      "n": 6,
+      "node": "frac.compare-unit-like",
+      "text": "Put these fractions in order from the smallest to the greatest:\n1/3, 1/9, 1/5, 1/2\nType only the denominators (the bottom numbers), in order, separated by commas.",
+      "answerType": "list",
+      "check": "(9, 5, 3, 2)",
+      "answer": [
+        9,
+        5,
+        3,
+        2
+      ],
+      "ordered": true
+    },
+    {
+      "n": 7,
+      "node": "mul.div-remainder",
+      "text": "47 stickers are shared equally among 5 children.\nHow many stickers does each child get, and how many are left over?\n(Type the number each child gets in the first box and the stickers left over in the second box.)",
+      "answerType": "remainder",
+      "check": "divmod(47, 5)",
+      "answer": [
+        9,
+        2
+      ]
+    },
+    {
+      "n": 8,
+      "node": "area.perimeter-rect",
+      "text": "The perimeter of a square is 36 cm. How long is one side of the square?",
+      "answerType": "integer",
+      "check": "36 / 4",
+      "answer": 9,
+      "unit": "cm"
+    },
+    {
+      "n": 9,
+      "node": "comp.count-multiply",
+      "text": "Use two different digits from 1, 3, 5, 7, 9 to make a 2-digit number (for example 35 or 53).\nHow many different 2-digit numbers can you make?",
+      "answerType": "integer",
+      "check": "5 * 4",
+      "answer": 20
+    },
+    {
+      "n": 10,
+      "node": "wp.bar-part-whole",
+      "text": "A ribbon 250 cm long is cut into two pieces. The longer piece is 48 cm longer than the shorter piece.\nHow long is the shorter piece?",
+      "answerType": "integer",
+      "check": "(250 - 48) / 2",
+      "answer": 101,
+      "unit": "cm"
+    },
+    {
+      "n": 11,
+      "node": "area.perimeter-rect",
+      "text": "A rectangle has a perimeter of 40 cm. Its length is 12 cm.\nHow many square centimetres is its area?",
+      "answerType": "integer",
+      "check": "12 * (40 / 2 - 12)",
+      "answer": 96,
+      "unit": "square centimetres"
+    },
+    {
+      "n": 12,
+      "node": "num.compare-100",
+      "text": "Use two different digits from 7, 4, 9 to make a 2-digit number.\nWhat is the greatest number you can make?",
+      "answerType": "integer",
+      "check": "97",
+      "answer": 97
+    }
+  ]
+}
